@@ -236,8 +236,8 @@ if [[ "$run_tests" == 1 ]]; then
   step "Running lint, type checks and tests"
   command -v uv >/dev/null || die "uv is not installed. Install it from https://docs.astral.sh/uv/ or use --skip-tests."
   uv sync --extra dev --frozen -q
-  uv run ruff check src tests ui evals scripts
-  uv run ruff format --check src tests ui evals scripts
+  uv run ruff check src tests evals scripts loadtest
+  uv run ruff format --check src tests evals scripts loadtest
   uv run mypy src
   # Point the integration suite at this project's containers, whatever DATABASE_URL in .env says.
   pg_pass_q=$(uv run python -c 'import sys, urllib.parse; print(urllib.parse.quote(sys.argv[1], safe=""))' "$POSTGRES_PASSWORD")
