@@ -13,6 +13,18 @@ This folder sets the technical direction for the LLM request path in Moontig. It
 | [../adr/](../adr/) | Decisions behind this design, one file per decision |
 | [../engineering/TECH_DIRECTION.md](../engineering/TECH_DIRECTION.md) | Principles and review checklist for anyone changing the LLM path |
 
+## Diagrams and Instagram carousel
+
+The [editable draw.io file](../moontig-llm-platform.drawio) has two pages. The first shows the proposed chat architecture and explains service boundaries and data ownership. The second has four numbered sequences with detailed explanations on the right. The [`.tml` copy](../moontig-llm-platform.tml) contains the same draw.io XML. Use the native `.drawio` file to open it in diagrams.net.
+
+The PNGs are 1080 × 1350 px (4:5). Post them in this order for the carousel.
+
+1. [High-level design](../moontig-instagram/01-hld.png)
+2. [Turn state](../moontig-instagram/02-turn-state.png)
+3. [Caching](../moontig-instagram/03-caching.png)
+4. [Guardrails](../moontig-instagram/04-guardrails.png)
+5. [Observability](../moontig-instagram/05-observability.png)
+
 ## Assessment
 
 Scored against what a production multi-tenant LLM web system needs, not against the MVP scope in [ARCHITECTURE.md](../ARCHITECTURE.md).
