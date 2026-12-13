@@ -15,15 +15,22 @@ This folder sets the technical direction for the LLM request path in Moontig. It
 
 ## Diagrams and Instagram carousel
 
-The [editable draw.io file](../moontig-llm-platform.drawio) has two pages. The first shows the proposed chat architecture and explains service boundaries and data ownership. The second has four numbered sequences with detailed explanations on the right. The [`.tml` copy](../moontig-llm-platform.tml) contains the same draw.io XML. Use the native `.drawio` file to open it in diagrams.net.
+Open the [standalone HTML viewer](../moontig-llm-platform.html) in a browser or edit the [draw.io source](../moontig-llm-platform.drawio). The viewer works offline and includes a sequence index plus zoom and pan controls. On narrow screens, the explanations appear below each diagram.
 
-The PNGs are 1080 × 1350 px (4:5). Post them in this order for the carousel.
+1. **HLD** maps public account access, the customer workspace and workspace administration onto the web, API, worker and data services.
+2. **LLD** includes eight numbered sequences with detailed explanations on the right. The first four cover implemented signup, chat, uploads and administration. The remaining four cover proposed turn state, caching, guardrails and observability.
 
-1. [High-level design](../moontig-instagram/01-hld.png)
-2. [Turn state](../moontig-instagram/02-turn-state.png)
-3. [Caching](../moontig-instagram/03-caching.png)
-4. [Guardrails](../moontig-instagram/04-guardrails.png)
-5. [Observability](../moontig-instagram/05-observability.png)
+The Instagram carousel is 1080 × 1350 px (4:5) per image. Follow the posting order below.
+
+1. [Application HLD](../moontig-instagram/01-hld.png)
+2. [Public account pages](../moontig-instagram/02-public.png)
+3. [Customer chat](../moontig-instagram/03-customer-chat.png)
+4. [Customer uploads](../moontig-instagram/04-customer-uploads.png)
+5. [Workspace administration](../moontig-instagram/05-admin.png)
+6. [Proposed turn state](../moontig-instagram/06-turn-state.png)
+7. [Proposed caching](../moontig-instagram/07-caching.png)
+8. [Proposed guardrails](../moontig-instagram/08-guardrails.png)
+9. [Proposed observability](../moontig-instagram/09-observability.png)
 
 ## Assessment
 
