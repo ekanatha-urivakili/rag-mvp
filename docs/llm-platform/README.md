@@ -13,6 +13,25 @@ This folder sets the technical direction for the LLM request path in Moontig. It
 | [../adr/](../adr/) | Decisions behind this design, one file per decision |
 | [../engineering/TECH_DIRECTION.md](../engineering/TECH_DIRECTION.md) | Principles and review checklist for anyone changing the LLM path |
 
+## Diagrams and Instagram carousel
+
+Open the [standalone HTML viewer](../moontig-llm-platform.html) in a browser or edit the [draw.io source](../moontig-llm-platform.drawio). The viewer works offline and includes a sequence index plus zoom and pan controls. On narrow screens, the explanations appear below each diagram.
+
+1. **HLD** maps public account access, the customer workspace and workspace administration onto the web, API, worker and data services.
+2. **LLD** includes eight numbered sequences with detailed explanations on the right. The first four cover implemented signup, chat, uploads and administration. The remaining four cover proposed turn state, caching, guardrails and observability.
+
+The Instagram carousel is 1080 × 1350 px (4:5) per image. Follow the posting order below.
+
+1. [Application HLD](../moontig-instagram/01-hld.png)
+2. [Public account pages](../moontig-instagram/02-public.png)
+3. [Customer chat](../moontig-instagram/03-customer-chat.png)
+4. [Customer uploads](../moontig-instagram/04-customer-uploads.png)
+5. [Workspace administration](../moontig-instagram/05-admin.png)
+6. [Proposed turn state](../moontig-instagram/06-turn-state.png)
+7. [Proposed caching](../moontig-instagram/07-caching.png)
+8. [Proposed guardrails](../moontig-instagram/08-guardrails.png)
+9. [Proposed observability](../moontig-instagram/09-observability.png)
+
 ## Assessment
 
 Scored against what a production multi-tenant LLM web system needs, not against the MVP scope in [ARCHITECTURE.md](../ARCHITECTURE.md).
