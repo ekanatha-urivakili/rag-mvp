@@ -174,7 +174,7 @@
           <mxGeometry x="44" y="872" width="1010" height="353" as="geometry" />
         </mxCell>
         <mxCell id="51" parent="1" value="Data ownership and dependencies" style="text;html=0;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Chalkboard SE;fontSize=24;fontColor=#2B2B2B;fontStyle=1;align=left;" vertex="1">
-          <mxGeometry x="68" y="884" width="1400" height="35" as="geometry" />
+          <mxGeometry x="68" y="884" width="956" height="35" as="geometry" />
         </mxCell>
         <mxCell id="52" parent="1" value="" style="rounded=1;absoluteArcSize=1;arcSize=13;fillColor=#EDF5FE;strokeColor=#D9D4C5;sketch=1;jiggle=1;" vertex="1">
           <mxGeometry x="69" y="932" width="460" height="125" as="geometry" />
